@@ -1,0 +1,41 @@
+*{box-sizing:border-box}[hidden]{display:none!important}html,body{margin:0;height:100%;background:#0b0f1c;color:#f0e6cf;font-family:Georgia,serif}
+#app{display:flex;flex-direction:column;height:100vh}
+header{display:flex;justify-content:space-between;align-items:center;padding:8px 16px;background:#141a2c;border-bottom:2px solid #c9a24d}
+.title{font-weight:bold;letter-spacing:2px;color:#ffd98a}
+.hud{display:flex;gap:14px;align-items:center;font-size:17px}
+button{background:#273142;color:#ffd98a;border:1px solid #c9a24d;border-radius:8px;padding:6px 14px;font-family:inherit;font-size:15px;cursor:pointer}
+button:hover{background:#35455f}
+#stage{position:relative;flex:1;overflow:hidden}
+#room{width:100%;height:100%;display:block}
+.hot{cursor:pointer;transition:filter .15s}
+.hot:hover{filter:brightness(1.35) drop-shadow(0 0 10px #ffd98a88)}
+#objective{position:absolute;top:10px;left:50%;transform:translateX(-50%);background:#0b0f1cd9;border:1px solid #c9a24d;border-radius:20px;padding:6px 20px;font-size:16px;white-space:nowrap}
+#toast{position:absolute;top:56px;left:50%;transform:translateX(-50%);background:#2f6f5e;color:#fff;border-radius:12px;padding:10px 22px;font-size:18px;box-shadow:0 6px 24px #000a;z-index:5}
+#overlay{position:absolute;inset:0;background:#05070fd9;display:flex;align-items:center;justify-content:center;z-index:6}
+#card{position:relative;background:linear-gradient(#232d47,#171f33);border:2px solid #c9a24d;border-radius:16px;padding:26px 34px;max-width:560px;width:92%;text-align:center;box-shadow:0 18px 50px #000}
+#card h2{margin:0 0 12px;color:#ffd98a}
+#closeCard{position:absolute;top:10px;right:10px}
+#cardBody{font-size:17px;line-height:1.55}
+.keypad{display:grid;grid-template-columns:repeat(3,64px);gap:10px;justify-content:center;margin:16px 0}
+.keypad button{font-size:24px;padding:14px 0}
+.display{font-size:34px;letter-spacing:10px;background:#0a1626;color:#7fd4ff;border:1px solid #7fd4ff;border-radius:10px;padding:8px;min-height:58px}
+.dialRow{display:flex;gap:26px;justify-content:center;align-items:center;margin:14px 0}
+.dialRow .num{font-size:52px;color:#ffd98a;min-width:80px}
+.dialRow button{font-size:22px;padding:8px 16px}
+.bookBtn{font-size:19px;margin:5px;padding:12px 18px;color:#fff;border:none}
+#startScreen,#winScreen{position:absolute;inset:0;background:#05070fb8;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:7}
+#startScreen h1,#winScreen h1{font-size:52px;color:#ffd98a;margin:0 0 14px;text-shadow:0 4px 24px #000}
+#startScreen p,#winScreen p{font-size:19px;line-height:1.6}
+#startBtn,#againBtn{font-size:23px;padding:14px 38px;margin-top:16px;background:#2f6f5e;color:#fff}
+.small{opacity:.75;font-size:15px!important}
+footer{display:flex;gap:18px;align-items:center;padding:10px 16px;background:#141a2c;border-top:2px solid #c9a24d;min-height:74px}
+#inventory{display:flex;align-items:center;gap:12px}
+.invLabel{font-weight:bold;color:#ffd98a;white-space:nowrap}
+#invItems{display:flex;gap:8px}
+.invItem{background:#273142;border:2px solid #5a6b8a;border-radius:12px;padding:7px 13px;font-size:17px;cursor:pointer}
+.invItem.sel{border-color:#ffd98a;background:#4a3a17;box-shadow:0 0 12px #ffd98a66}
+.empty{opacity:.6;font-style:italic}
+#message{flex:1;font-size:17px;font-style:italic;color:#d8c9a3}
+@keyframes swing{0%,100%{transform:rotate(9deg)}50%{transform:rotate(-9deg)}}
+#pendulum{transform-origin:650px 215px;animation:swing 2s ease-in-out infinite}
+.shake{animation:shake .35s}@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
