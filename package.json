@@ -1,0 +1,1 @@
+{"engines":{"node":">=22.18"},"license":"MIT","name":"clockmaker-study","private":true,"scripts":{"serve":"node serve.ts","start":"node main.ts"},"version":"1.0.0"}
